@@ -1,4 +1,6 @@
-# builtbyshailendra.github.io
+# Shailendra Singh · engineering portfolio
+
+Start with [Policy Replay](https://builtbyshailendra.github.io/policy-replay/) for the £5 and £9 fare comparison or [Write Witness](https://builtbyshailendra.github.io/write-witness/) to see why a restored ticket might be duplicated. Both are synthetic experiments. The site links to the source and to a separate Kubernetes drill.
 
 My website: https://builtbyshailendra.github.io
 

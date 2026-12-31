@@ -152,4 +152,40 @@ article > p { max-width: 35em; }
   .once .object :is(b, i) { font-size: 22px; border-width: 3px; }
   .once .ok { left: 20px; top: 92px; }
 }
+header {padding:44px 0 20px}
+header > div {z-index:1}
+header .lead {max-width:24em;font-size:clamp(22px,2.35vw,30px);margin-bottom:15px}
+header h1 {font-size:clamp(47px,8.2vw,111px);line-height:1.04;margin-bottom:15px}
+.angles {pointer-events:none;top:56px}
+.eyeline,#start-label,.note-top,.sample span,.skills,.bench {font:normal 16px/1.4 "Courier Prime",monospace}
+.eyeline,#start-label {text-transform:uppercase;letter-spacing:.09em;color:var(--knife);font-weight:bold}
+.skills {max-width:52em;color:var(--print)}
+header .links {margin-top:18px;font-size:18px}
+#start {margin-top:22px;scroll-margin-top:24px}
+#start-label {display:flex;align-items:center;gap:18px;margin:0 0 20px}
+#start-label:after{height:1px;content:"";background:var(--bold);flex:1}
+.experiments {display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,3vw,50px)}
+.note {min-width:0;padding:clamp(21px,2.3vw,36px);background:#fff4d9;color:#1b3431;position:relative;box-shadow:0 14px 20px -14px #001b1cba,0 2px 4px #00262155}
+.restore {background:#e0edf2;color:#192f44;rotate:.45deg}
+.rail {rotate:-.55deg}
+.note-top,.sample,.actions {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px}
+.note-top {font-size:15px;border-bottom:1px solid #253a344d;padding-bottom:12px}
+.note h3 {font:normal clamp(30px,2.9vw,42px)/1.05 "Source Serif",Georgia,serif;letter-spacing:-.04em;margin:19px 0}
+.sample {position:relative;justify-content:space-evenly;padding:14px 0;border-block:2px dashed #183b4044;margin:0 0 16px;flex-wrap:nowrap}
+.sample b {font:700 clamp(36px,3.35vw,54px)/1 Overpass,sans-serif;display:block;letter-spacing:-.05em}
+.sample>div {text-align:center;flex:1}
+.sample span {font-size:15px;display:block}
+.sample .arrow{font:normal 32px/1 Overpass,sans-serif;opacity:.66}
+.rail .sample div:first-child,.restore .sample div:last-child {color:#963322}
+.note p {line-height:1.4;margin-bottom:19px}
+.actions {margin-top:auto;justify-content:flex-start;gap:20px}
+.actions a {font-weight:700;text-underline-offset:4px}
+.actions a:first-child {padding:9px 16px 7px;background:#173b38;color:#fff6df;text-decoration:none;border-radius:3px}
+.restore .actions a:first-child {background:#192f44}
+.actions a:first-child:hover {background:#94501d}
+.bench {font-size:15px;margin-top:23px;color:var(--print)}
+.bench a {text-underline-offset:4px}
+@media(max-width:850px){.experiments{grid-template-columns:1fr}.note{rotate:0deg}.eyeline,.skills,#start-label,.sample span{font-size:14px}.sample .arrow{font-size:26px}header{padding-top:30px}.note-top{font-size:13px}header .links{gap:8px 16px;font-size:17px}.bench{line-height:1.6}.actions{font-size:17px}}
+@media(max-width:380px){.note{padding:17px}.sample span{font-size:13px}.note h3{font-size:28px}.note-top{font-size:12px}.eyeline{font-size:12px}}
+@media(max-width:480px){.eyeline{font-size:12px;letter-spacing:.04em}header .links{justify-content:space-between;gap:8px;font-size:clamp(14px,4vw,17px)}.sample span{font-size:13px}}
 @media print { body { background: none; color: #000; } }

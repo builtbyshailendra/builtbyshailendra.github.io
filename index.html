@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shailendra Singh</title>
-<meta name="description" content="I build AI systems around how a team really works, and the tests that show whether they can be trusted. Six projects to try, and the code of thirty-one.">
+<meta name="description" content="Shailendra Singh, forward deployed engineer. Try an AI policy replay, a PostgreSQL recovery drill and six other working demos.">
 <meta property="og:title" content="Shailendra Singh">
-<meta property="og:description" content="I build AI systems around how a team really works, and the tests that show whether they can be trusted.">
+<meta property="og:description" content="Try eight engineering projects in a browser. Inspect a stale AI citation or follow a customer request through a database restore.">
 <meta property="og:image" content="https://builtbyshailendra.github.io/desk.png">
 <meta property="og:url" content="https://builtbyshailendra.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,10 +21,11 @@
 <div class="ruler" aria-hidden="true"></div>
 <header>
   <div>
+    <p class="eyeline">Forward deployed engineer · India</p>
     <h1>Shailendra Singh</h1>
-    <p class="lead">I'm a forward deployed engineer. I build AI systems around how a team really works, and the tests that show whether they can be trusted.</p>
-    <p>I come from the production side: Kubernetes, Terraform, CI/CD, observability and cloud cost. So I test things the way production breaks them. I'm a Certified Kubernetes Administrator and a Red Hat Certified System Administrator.</p>
-    <p class="links"><a href="https://github.com/builtbyshailendra">GitHub</a> <a href="https://www.linkedin.com/in/shailendra-singh-devops/">LinkedIn</a></p>
+    <p class="lead">I build AI tools for operations teams and test what happens when the data, the model or the infrastructure changes.</p>
+    <p class="skills">Python · TypeScript · AWS · Kubernetes · PostgreSQL &nbsp; / &nbsp; CKA · RHCSA</p>
+    <p class="links"><a href="#start">Demos ↓</a> <a href="#parts">All projects</a> <a href="https://github.com/builtbyshailendra">GitHub</a> <a href="https://www.linkedin.com/in/shailendra-singh-devops/">LinkedIn</a></p>
   </div>
   <svg class="angles" viewBox="0 0 420 420" aria-hidden="true">
     <path d="M400 400V20M400 400H20M400 400L131.3 131.3M400 400L210 70.9M400 400L70.9 210"/>
@@ -34,6 +35,26 @@
 </header>
 
 <main>
+<section id="start" aria-labelledby="start-label">
+  <h2 id="start-label">Two experiments to start with</h2>
+  <div class="experiments">
+    <article class="note rail">
+      <div class="note-top"><span>01 &nbsp; AI evaluation</span><span>Policy Replay</span></div>
+      <h3>Why did the assistant quote the wrong fare?</h3>
+      <div class="sample"><div><b>£5</b><span>Last indexed</span></div><span class="arrow">→</span><div><b>£9</b><span>Valid on 12 June</span></div></div>
+      <p>Change the journey date, inspect the two citations and see which of 24 test cases would stop a release.</p>
+      <div class="actions"><a href="/policy-replay/">Compare fares ↗</a><a href="https://github.com/builtbyshailendra/policy-replay">Code</a></div>
+    </article>
+    <article class="note restore">
+      <div class="note-top"><span>02 &nbsp; Reliability</span><span>Write Witness</span></div>
+      <h3>Can a successful restore duplicate a ticket?</h3>
+      <div class="sample"><div><b>#1</b><span>Complete restore</span></div><span class="arrow">/</span><div><b>#2</b><span>Retry key missing</span></div></div>
+      <p>Follow a retry through two restored PostgreSQL databases. Both start with the same ticket and audit history.</p>
+      <div class="actions"><a href="/write-witness/">Follow the retry ↗</a><a href="https://github.com/builtbyshailendra/write-witness">Code</a></div>
+    </article>
+  </div>
+  <p class="bench">Both use synthetic data. For the cluster test, see <a href="https://github.com/builtbyshailendra/deploy-baseline/actions/runs/52896258868">33 retries during a Kubernetes rollback ↗</a></p>
+</section>
 <section class="desk" aria-label="Six projects">
 
 <div>
