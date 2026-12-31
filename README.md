@@ -10,4 +10,8 @@ Drag the exhibits with a mouse. Press Escape or use **Reset desk** to put everyt
 
 The [Write Witness lab](https://builtbyshailendra.github.io/write-witness/lab.html) lets you switch between eight recorded results across backups, version changes and concurrent requests.
 
+## Check the portfolio
+
+With Python and Playwright available, install Chromium once with `python -m playwright install chromium`. Run `python .github/check_site.py` to verify the eight demo destinations, internal anchors, touch controls and drag behavior. The check runs against a local file by default. Use `python .github/check_site.py https://builtbyshailendra.github.io/` to check the deployed page. The test verifies link targets in the page. Each demo has its own functionality and testing scope.
+
 The contract clause is from [CUAD](https://www.atticusprojectai.org/cuad) by The Atticus Project, CC BY 4.0. The fonts are Overpass, Andika, Courier Prime, Share Tech Mono, Big Shoulders Stencil and Source Serif, under the [SIL Open Font License](fonts-license.txt). The code is under the [MIT licence](LICENSE).
