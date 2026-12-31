@@ -188,4 +188,10 @@ header .links {margin-top:18px;font-size:18px}
 @media(max-width:850px){.experiments{grid-template-columns:1fr}.note{rotate:0deg}.eyeline,.skills,#start-label,.sample span{font-size:14px}.sample .arrow{font-size:26px}header{padding-top:30px}.note-top{font-size:13px}header .links{gap:8px 16px;font-size:17px}.bench{line-height:1.6}.actions{font-size:17px}}
 @media(max-width:380px){.note{padding:17px}.sample span{font-size:13px}.note h3{font-size:28px}.note-top{font-size:12px}.eyeline{font-size:12px}}
 @media(max-width:480px){.eyeline{font-size:12px;letter-spacing:.04em}header .links{justify-content:space-between;gap:8px;font-size:clamp(14px,4vw,17px)}.sample span{font-size:13px}}
+@media (max-width:850px), (pointer:coarse) {
+  .links a,.actions a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  header .links {align-items:center;row-gap:2px}
+  .actions a:last-child {padding-inline:6px}
+}
+.links a:focus-visible,.actions a:focus-visible {outline:3px solid currentColor;outline-offset:4px}
 @media print { body { background: none; color: #000; } }
