@@ -49,12 +49,13 @@
       <div class="note-top"><span>02 &nbsp; Reliability</span><span>Write Witness</span></div>
       <h3>Can a successful restore duplicate a ticket?</h3>
       <div class="sample"><div><b>#1</b><span>Complete restore</span></div><span class="arrow">/</span><div><b>#2</b><span>Retry key missing</span></div></div>
-      <p>Follow a retry through two restored PostgreSQL databases. Both start with the same ticket and audit history.</p>
-      <div class="actions"><a href="/write-witness/">Follow the retry ↗</a><a href="https://github.com/builtbyshailendra/write-witness">Code</a></div>
+      <p>Compare two restored databases. Then try a rollback or see what happens when two servers get the same request.</p>
+      <div class="actions"><a href="/write-witness/lab.html">Follow the retry ↗</a><a href="https://github.com/builtbyshailendra/write-witness">Code</a></div>
     </article>
   </div>
   <p class="bench">Both use synthetic data. For the cluster test, see <a href="https://github.com/builtbyshailendra/deploy-baseline/actions/runs/52896258868">33 retries during a Kubernetes rollback ↗</a></p>
 </section>
+<button id="reset" type="button" hidden>Reset desk <kbd>Esc</kbd></button>
 <section class="desk" aria-label="Six projects">
 
 <div>

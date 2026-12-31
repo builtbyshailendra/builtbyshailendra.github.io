@@ -47,6 +47,9 @@ article h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px;
 article > p { max-width: 35em; }
 .object { position: relative; color: #1b2440; box-shadow: 0 1px 2px #0006, 0 14px 28px -10px #0009; touch-action: pan-y; }
 .object * { user-select: none; }
+#reset {position:fixed;right:20px;bottom:22px;z-index:10000;min-height:44px;padding:8px 14px;color:#153534;background:#fff4d9;border:1px solid #153534;border-radius:5px;font:700 16px Overpass,sans-serif;box-shadow:0 4px 16px #001e2060;cursor:pointer}
+#reset kbd {margin-left:8px;border:1px solid;padding:2px 4px;border-radius:3px;font-size:13px}
+#reset:focus-visible {outline:3px solid white;outline-offset:3px}
 .held { cursor: grabbing; box-shadow: 0 2px 3px #0005, 0 34px 44px -14px #000a; }
 @media (hover: hover) { .object { cursor: grab; } .held { cursor: grabbing; } }
 
@@ -194,4 +197,4 @@ header .links {margin-top:18px;font-size:18px}
   .actions a:last-child {padding-inline:6px}
 }
 .links a:focus-visible,.actions a:focus-visible {outline:3px solid currentColor;outline-offset:4px}
-@media print { body { background: none; color: #000; } }
+@media print { body { background: none; color: #000; } #reset {display:none} .object {translate:none !important} }
