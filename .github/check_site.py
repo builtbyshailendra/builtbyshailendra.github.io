@@ -55,6 +55,13 @@ def check_navigation(page):
 def check_links_at_touch_widths(page):
     for width in WIDTHS:
         page.set_viewport_size({"width": width, "height": 900})
+        for index in [1, 2, 3, 4, 0]:
+            page.locator("#fault").select_option(index=index)
+            expect(page.locator("#blind")).to_have_text("1 refund" if index else "2 refunds")
+            expect(page.locator("#careful")).to_have_text("1 refund")
+            if index in (0, 4):
+                expect(page.locator("#outcome")).to_contain_text("review")
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"), (width, index)
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth"), width
         links = page.locator("header .links a,#start .actions a")
         bounds = links.evaluate_all("""links => links.map(a=>{

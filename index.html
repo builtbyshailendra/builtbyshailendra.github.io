@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shailendra Singh</title>
+<title>Shailendra Singh · AI evaluation and platform reliability</title>
 <meta name="description" content="Shailendra Singh, forward deployed engineer. Try an AI policy replay, a PostgreSQL recovery drill and six other working demos.">
 <meta property="og:title" content="Shailendra Singh">
 <meta property="og:description" content="Try eight engineering projects in a browser. Inspect a stale AI citation or follow a customer request through a database restore.">
@@ -54,6 +54,28 @@
     </article>
   </div>
   <p class="bench">Both use synthetic data. For the cluster test, see <a href="https://github.com/builtbyshailendra/deploy-baseline/actions/runs/52896258868">33 retries during a Kubernetes rollback ↗</a></p>
+</section>
+<section id="refund" aria-labelledby="refund-title">
+  <div>
+    <p class="stamp">Field Copilot &nbsp; / &nbsp; Fault drill</p>
+    <h2 id="refund-title">The worker crashed. Did the refund go through?</h2>
+    <p>An agent had approval for one refund. Try five failures from a simulated payment provider and compare the number of refunds it actually issued.</p>
+    <label for="fault" hidden>Where did the worker fail?</label>
+    <select id="fault" hidden>
+      <option>Receipt hidden, retry key expired</option>
+      <option>Crash before the call</option>
+      <option>Crash after the provider commits</option>
+      <option>Crash after the provider responds</option>
+      <option>Receipt lookup times out</option>
+    </select>
+  </div>
+  <div class="tally" aria-live="polite" aria-atomic="true">
+    <div><span>Retry blindly</span><strong id="blind">2 refunds</strong></div>
+    <div><span>Check first</span><strong id="careful">1 refund</strong></div>
+    <p id="outcome">The provider hid the receipt until the retry key expired. Checking first held the request for review. Retrying paid twice.</p>
+    <a href="https://github.com/builtbyshailendra/field-copilot/blob/5a4b01fb6ea0c2b1cc79e3f1ca677e7ae04116aa/core/evals/results/receipt-drill.json">Recorded results ↗</a>
+    <a href="https://github.com/builtbyshailendra/field-copilot/blob/5a4b01fb6ea0c2b1cc79e3f1ca677e7ae04116aa/core/tests/test_receipts.py">Tests ↗</a>
+  </div>
 </section>
 <button id="reset" type="button" hidden>Reset desk <kbd>Esc</kbd></button>
 <section class="desk" aria-label="Six projects">
@@ -147,5 +169,6 @@
 </section>
 </main>
 <script src="desk.js"></script>
+<script src="refund.js"></script>
 </body>
 </html>
